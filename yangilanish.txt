@@ -1,0 +1,8 @@
+EimzoYordamchi-yangilanish/1
+versiya=2.1.0
+sana=2026-12-23
+fayl=EimzoYordamchi-2.1.0.exe
+hajm=305152
+sha256=41efd9fd2fc4added7127e906da84526407fc9ce6d391fe76df8c274618ad18d
+izoh=Avtomatik yangilanish qo'shildi
+imzo=X+plsod7VnLtNg26PQt5ZcJe7W020LtwHkNX6b2uY80KnmRr7lQ+G+ftmhXSlB0yWdzsiLdCh9V5UfPYlflMPg==
