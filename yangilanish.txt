@@ -1,8 +1,8 @@
 EimzoYordamchi-yangilanish/1
-versiya=2.3.0
+versiya=2.4.0
 sana=2026-12-24
-fayl=EimzoYordamchi-2.3.0.exe
-hajm=320000
-sha256=0af2e7ecbc8d691184715defee3ea60bbd54e4ed80ba272b8863ffa303705bb0
-izoh=O'rnatish va dastur oynalari har qanday ekranga moslashadi. Windows masshtabi 125-150% bo'lgan kompyuterda E-IMZO oynasini o'lchash tuzatildi
-imzo=jXRpDyjGoz1RA9G1fLI3uC0aeN5poqT2bwQZmKQii7S63PE1Q5w7wGS55vH27p9iLMVXNUSkI1tWewg6BKE0ZQ==
+fayl=EimzoYordamchi-2.4.0.exe
+hajm=360448
+sha256=bd12bbd07dfacb5eb4eeb7301729d9d51c474091724c8c0d31e9bdac9784430f
+izoh=Yangi «Saytlar» bo'limi: har bir saytga ruxsatni alohida ochasiz yoki yopasiz. Yangi «Tarix» bo'limi: kirish va imzolashlar tarixi, qidirish va Excel uchun saqlash. O'xshash nomli soxta saytlar endi aniqroq ajratiladi.
+imzo=u7iKd3yjuni7FYYzqZ2AYmkPlN7Tohv9H9eJIxBSHmh5MM4j8APCUehXninB1rQ88YBvPsoPBDM7/SI+CTwl5w==
