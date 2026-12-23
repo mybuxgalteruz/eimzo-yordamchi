@@ -31,6 +31,9 @@ p { margin:0 0 12px; } p:last-child, ul:last-child, ol:last-child { margin-botto
 ol, ul { margin:0; padding-left:1.3em; } li { margin:0 0 8px; }
 a { color:var(--blue); }
 code { font:14px/1.5 Consolas,ui-monospace,monospace; background:var(--bg); border:1px solid var(--line); border-radius:6px; padding:8px 10px; display:block; overflow-wrap:anywhere; }
+/* yuklangan faylning ko'rinishi: papkada aynan shu belgi va nom turadi */
+.f { display:flex; align-items:center; gap:14px; margin:0 0 16px; padding:12px 16px; background:var(--bg); border:1px solid var(--line); border-radius:8px; }
+.f img { width:40px; height:40px; flex:none; } .f b { display:block; font-weight:600; overflow-wrap:anywhere; } .f span { color:var(--mute); font-size:15px; }
 footer { color:var(--mute); font-size:15px; padding:10px 0 48px; }
 @media (max-width:520px) { header { padding:36px 0 40px; } section { padding:22px 20px; } }
 </style>
@@ -46,6 +49,7 @@ footer { color:var(--mute); font-size:15px; padding:10px 0 48px; }
 <main><div class="w">
 <section>
 <h2>O'rnatish</h2>
+<div class="f"><img src="logo.png" alt=""><div><b>EimzoYordamchi-Setup.exe</b><span>Yuklangan fayl papkada shu belgi bilan turadi</span></div></div>
 <ol>
 <li>Yuklangan faylni oching va «O'rnatish» ni bosing. Administrator huquqi kerak emas. E-IMZO oldindan o'rnatilgan bo'lsin.</li>
 <li>Dasturda «Telegram orqali so'rash» ni bosing. Kompyuter kodingiz xabarga o'zi yoziladi, siz ismingizni qo'shib yuborasiz.</li>
@@ -66,7 +70,8 @@ footer { color:var(--mute); font-size:15px; padding:10px 0 48px; }
 </ul>
 </section>
 <section>
-<h2>Windows ogohlantirsa</h2>
+<h2>Brauzer yoki Windows ogohlantirsa</h2>
+<p>Chrome yangi dasturlarni yuklash paytida Google orqali tekshiradi. Shu paytda fayl yonida undov belgisi chiqadi, ba'zan u «Готово» yozuvidan keyin ham qoladi. Chrome faylni bloklasa yoki «xavfli» deb yozsa, uni ochmang va muallifga yozing.</p>
 <p>Birinchi o'rnatishda Windows «Неизвестный издатель» deb ko'rsatishi mumkin: dasturda hali nashriyot sertifikati yo'q. Faylni faqat shu sahifadan yoki muallifning o'zidan oling.</p>
 <p id="t" hidden>Fayl aynan shu yerdan ekanini tekshirish uchun PowerShell'da <b>Get-FileHash</b> buyrug'ini ishlating. SHA-256 quyidagiga teng chiqishi kerak:</p>
 <code id="h" hidden></code>
