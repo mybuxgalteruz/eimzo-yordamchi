@@ -1,8 +1,8 @@
 EimzoYordamchi-yangilanish/1
-versiya=2.2.0
-sana=2026-12-23
-fayl=EimzoYordamchi-2.2.0.exe
-hajm=308224
-sha256=68bae8cbc315a30d9b6983b8ff6c4773c99408d5195a07e34314490e2e7357ab
-izoh=Kalitni aniqroq taniydi, xato tanlangan kalitni o'zi bekor qiladi, muddati tugagan kalitdan ogohlantiradi
-imzo=6Qm03nqDOqajwyn9JH/3qsAhh6eZBJhfHvtyuEd2U4JS4l1zpYMZkw4PxluCFeSRXFefRBCR+hwqPEFITScKcg==
+versiya=2.3.0
+sana=2026-12-24
+fayl=EimzoYordamchi-2.3.0.exe
+hajm=320000
+sha256=0af2e7ecbc8d691184715defee3ea60bbd54e4ed80ba272b8863ffa303705bb0
+izoh=O'rnatish va dastur oynalari har qanday ekranga moslashadi. Windows masshtabi 125-150% bo'lgan kompyuterda E-IMZO oynasini o'lchash tuzatildi
+imzo=jXRpDyjGoz1RA9G1fLI3uC0aeN5poqT2bwQZmKQii7S63PE1Q5w7wGS55vH27p9iLMVXNUSkI1tWewg6BKE0ZQ==
