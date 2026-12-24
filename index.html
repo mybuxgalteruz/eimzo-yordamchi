@@ -12,25 +12,31 @@
 <meta property="og:image" content="https://mybuxgalteruz.github.io/eimzo-yordamchi/havola.png">
 <link rel="icon" href="logo.png">
 <style>
-:root { --navy:#0f2a47; --blue:#1b5aa0; --amber:#f2b233; --ink:#1a2433; --mute:#5a6777; --line:#dfe5ec; --bg:#f3f6fa; }
+/* Ranglar dasturdagi bilan bir xil (src\Dizayn.cs, Uslub). To'q yuza: to'q ko'k gradient, oq matn, urg'u - tilla tugma.
+   Yorug' yuza: fon, to'q matn. Havolalar matn rangida, tagiga chizilgan: tilla faqat bitta asosiy tugmada. */
+:root { --navy:#0e2a47; --navy1:#0b223c; --navy2:#143f6e; --blue:#1660c0; --amber:#f2b233; --ink:#182230; --mute:#5c697a; --line:#d9e0e9; --bg:#f3f6fa; }
 * { box-sizing:border-box; }
 body { margin:0; font:17px/1.6 "Segoe UI",system-ui,-apple-system,Roboto,sans-serif; color:var(--ink); background:var(--bg); }
 .w { max-width:880px; margin:0 auto; padding:0 24px; }
-header { background:var(--navy); color:#fff; padding:56px 0 60px; }
+header { background:var(--navy); background:linear-gradient(180deg,var(--navy1),var(--navy2)); color:#fff; padding:56px 0 54px; }
 header img { width:84px; height:84px; display:block; }
 h1 { font-size:clamp(32px,6vw,46px); line-height:1.15; margin:22px 0 12px; font-weight:650; letter-spacing:-.01em; }
-header p { margin:0 0 28px; max-width:34em; color:#cfdae8; font-size:19px; }
-.b { display:inline-block; background:var(--amber); color:#14202e; font-weight:650; text-decoration:none; padding:14px 26px; border-radius:8px; }
-.b:hover { background:#ffc54d; }
+header p { margin:0 0 28px; max-width:34em; color:#cedced; font-size:19px; }
+.b { display:inline-block; background:var(--amber); color:var(--navy); font-weight:650; text-decoration:none; padding:14px 26px; border-radius:8px; box-shadow:0 2px 0 rgba(0,0,0,.22); transition:background-color .15s; }
+.b:hover { background:#ffc552; }
+/* dasturdagi holat nishonlari kabi: uchta asosiy va'da */
+.n { list-style:none; display:flex; flex-wrap:wrap; gap:8px; margin:22px 0 0; padding:0; }
+.n li { margin:0; padding:5px 12px; border-radius:99px; background:rgba(255,255,255,.12); color:#e6edf6; font-size:15px; }
 :focus-visible { outline:3px solid var(--amber); outline-offset:3px; }
-header small { display:block; margin-top:14px; color:#a9b9cc; font-size:15px; min-height:1.6em; }
+header small { display:block; margin-top:14px; color:#b0c5dd; font-size:15px; min-height:1.6em; }
 main { padding:44px 0 20px; }
-section { background:#fff; border:1px solid var(--line); border-radius:12px; padding:26px 28px; margin:0 0 18px; }
+section { background:#fff; border:1px solid var(--line); border-radius:12px; box-shadow:0 2px 0 rgba(14,42,71,.07); padding:26px 28px; margin:0 0 18px; }
 h2 { font-size:22px; line-height:1.3; margin:0 0 12px; font-weight:650; }
 p { margin:0 0 12px; } p:last-child, ul:last-child, ol:last-child { margin-bottom:0; }
 ol, ul { margin:0; padding-left:1.3em; } li { margin:0 0 8px; }
-a { color:var(--blue); }
+a { color:var(--ink); text-decoration:underline; text-underline-offset:2px; } a:hover { color:var(--blue); }
 code { font:14px/1.5 Consolas,ui-monospace,monospace; background:var(--bg); border:1px solid var(--line); border-radius:6px; padding:8px 10px; display:block; overflow-wrap:anywhere; }
+[hidden] { display:none !important; } /* e'lon yuklanmasa, bo'sh xesh qutisi ko'rinmasin: "display:block" hidden belgisini bekor qilardi */
 /* yuklangan faylning ko'rinishi: papkada aynan shu belgi va nom turadi */
 .f { display:flex; align-items:center; gap:14px; margin:0 0 16px; padding:12px 16px; background:var(--bg); border:1px solid var(--line); border-radius:8px; }
 .f img { width:40px; height:40px; flex:none; } .f b { display:block; font-weight:600; overflow-wrap:anywhere; } .f span { color:var(--mute); font-size:15px; }
@@ -45,6 +51,7 @@ footer { color:var(--mute); font-size:15px; padding:10px 0 48px; }
 <p>E-IMZO oynasi chiqqanda dastur qaysi kalit tanlanganini taniydi, parolni o'zi yozadi va OK ni bosadi.</p>
 <a class="b" href="EimzoYordamchi-Setup.exe" download>Windows uchun yuklab olish</a>
 <small id="v">Windows 10 va 11 uchun</small>
+<ul class="n"><li>Parollar faqat sizning kompyuteringizda</li><li>Har bir sayt va firmaga alohida ruxsat</li><li>O'zi yangilanadi</li></ul>
 </div></header>
 <main><div class="w">
 <section>
@@ -67,6 +74,7 @@ footer { color:var(--mute); font-size:15px; padding:10px 0 48px; }
 <ul>
 <li>Parollar faqat sizning kompyuteringizda, shifrlangan holda turadi. Ular hech qayerga yuborilmaydi.</li>
 <li>Notanish sayt parol so'rasa, dastur avval sizdan so'raydi. Har bir saytga alohida ruxsat berasiz: kirish va imzolash, faqat kirish yoki yopiq. Kirish bilan imzolashni dastur sahifaga qarab o'zi ajratadi, notanish sahifada bir marta so'rab, eslab qoladi.</li>
+<li>Bir nechta firma kaliti bilan ishlasangiz, bitta saytda ayrim firmaga boshqacha ruxsat berasiz: masalan, bir firmaga faqat kirish, boshqasiga yopiq. Bu ixtiyoriy, belgilanmagan firmalar saytning umumiy ruxsatida qoladi.</li>
 <li>Dasturni 15 daqiqadan 2 soatgacha vaqtincha to'xtatib qo'ysa bo'ladi.</li>
 <li>Kirish va imzolash tarixi faqat sizning kompyuteringizda saqlanadi.</li>
 <li>Yangi versiyalar o'zi o'rnatiladi. Dastur ularni muallifning raqamli imzosi bilan tekshiradi, begona yoki buzilgan faylni rad etadi.</li>

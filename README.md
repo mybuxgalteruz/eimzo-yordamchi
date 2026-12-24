@@ -17,7 +17,7 @@ Dastur faqat muallif bergan kalit bilan ishlaydi, har bir kompyuterga alohida ka
 ## Xavfsizlik
 
 - Parollar faqat foydalanuvchining kompyuterida, shifrlangan holda turadi va hech qayerga yuborilmaydi.
-- Notanish sayt imzo so'rasa, dastur avval foydalanuvchidan so'raydi.
+- Notanish sayt imzo so'rasa, dastur avval foydalanuvchidan so'raydi. Ruxsat har bir saytga alohida beriladi, xohlasa ayrim firmaga boshqacha.
 - Yangi versiyalar o'zi o'rnatiladi. Har biri muallifning raqamli imzosi (ECDSA P-256) va SHA-256 bilan tekshiriladi, mos kelmasa rad etiladi.
 
 ## Bu yerdagi fayllar

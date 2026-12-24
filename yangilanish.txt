@@ -1,8 +1,8 @@
 EimzoYordamchi-yangilanish/1
-versiya=2.6.0
-sana=2026-12-24
-fayl=EimzoYordamchi-2.6.0.exe
-hajm=393728
-sha256=2f88047ca13cc6892c63e707cd50f70244ce9ac3eb08611710219686d41cd668
-izoh=Dastur himoyasi kuchaytirildi. Foydalanish shartlariga mualliflik huquqi bandi qo'shildi.
-imzo=AUUy1lQXNg0QXJUQrSO41DI9gqc734m8+34mg3oX9bXAOZKzSu9SmhxWEGLn7EXzMyKhDXxhgVaz6gN/7mREvA==
+versiya=2.7.0
+sana=2026-12-25
+fayl=EimzoYordamchi-2.7.0.exe
+hajm=414720
+sha256=560980d940f01a337944b749b8780f24e1cdb78754eb29dd68e7e64f16fc97b8
+izoh=Saytga ruxsatni endi ayrim firmalar bo'yicha alohida berish mumkin: «Saytlar» bo'limida «Firmalar bo'yicha». Dastur ko'rinishi yangilandi.
+imzo=l/EK6C/ECMQXQkftMZV5hHtgd9dY31TOlf/F5HnvcNRuyrq9nmP5Y+pSli47FNjugwcL5Bw/XgsCQXuEfppRrg==
