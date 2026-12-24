@@ -1,8 +1,8 @@
 EimzoYordamchi-yangilanish/1
-versiya=2.5.0
+versiya=2.6.0
 sana=2026-12-24
-fayl=EimzoYordamchi-2.5.0.exe
-hajm=398336
-sha256=fe634aa8e12de502b0074c2dcf31bcd5298b15f27e68649e312c156b4c9cb82d
-izoh=Kirish va imzolashga alohida ruxsat: umumiy va har bir sayt uchun. Dastur ularni sahifaga qarab o'zi ajratadi, notanish sahifada bir marta so'rab, eslab qoladi. Soat yonidagi belgidan vaqtincha to'xtatish. Sozlama saqlangani haqida xabar. Avtomatik yangilanish doim yoniq.
-imzo=RcEYUn8BJjDT78IGwSyrfogezv4vhdutUpSe0o1f1GV8uwb6p62NHVgXmDmk6z0UA68AAxq0IQdH9z7sSzGglA==
+fayl=EimzoYordamchi-2.6.0.exe
+hajm=393728
+sha256=2f88047ca13cc6892c63e707cd50f70244ce9ac3eb08611710219686d41cd668
+izoh=Dastur himoyasi kuchaytirildi. Foydalanish shartlariga mualliflik huquqi bandi qo'shildi.
+imzo=AUUy1lQXNg0QXJUQrSO41DI9gqc734m8+34mg3oX9bXAOZKzSu9SmhxWEGLn7EXzMyKhDXxhgVaz6gN/7mREvA==

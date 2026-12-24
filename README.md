@@ -28,6 +28,6 @@ Dastur faqat muallif bergan kalit bilan ishlaydi, har bir kompyuterga alohida ka
 | `yangilanish.txt` | Imzolangan e'lon: versiya, hajm, SHA-256 |
 | `EimzoYordamchi-<versiya>.exe` | O'rnatilgan dasturlar o'zi oladigan yangilanish fayllari |
 
-Dastur kodi ochiq emas. E-IMZO yordamchi E-IMZO'ning rasmiy mahsuloti emas.
+Dastur kodi ochiq emas. Uni nusxalash, o'zgartirish, kodini ochish va tarqatish muallif ruxsatisiz taqiqlanadi. E-IMZO yordamchi E-IMZO'ning rasmiy mahsuloti emas.
 
 © 2026 Faxriddin Raximov, My Buxgalter System. Barcha huquqlar himoyalangan.
